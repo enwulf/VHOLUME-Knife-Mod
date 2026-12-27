@@ -1,0 +1,8 @@
+/build/
+/work/
+/unreal/Build/
+/unreal/Config/DefaultEngine.ini
+/unreal/DerivedDataCache/
+/unreal/Intermediate/
+/unreal/Saved/
+/installer/files/VholumeKnife_P.pak

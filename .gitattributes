@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.cmd eol=crlf
+*.cs eol=crlf
+*.ps1 eol=crlf
+*.cache binary
+*.gif binary
+*.jpg binary
+*.png binary
+*.uasset binary
+*.as linguist-language=AngelScript
